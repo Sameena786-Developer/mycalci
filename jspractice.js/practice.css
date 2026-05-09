@@ -1,0 +1,86 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+}
+.container{
+    width: 250px;
+    height:350px ;
+    border: 2px solid black;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    align-self: center;
+    justify-content: center;
+    background-color: #4B5563;
+}
+.inner{
+    width: 85%;
+    height:90% ;
+    border: 2px solid black;
+    margin: 8px 8px 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-radius: 5px;
+    background-color: #1e1e1e;
+   
+}
+.screen{
+    width: 100%;
+    height: 25%;
+    border: 2px solid black;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    border-bottom: 2px solid black;
+    background-color: #1e1e1e;
+    color: beige;
+    border-radius: 5px;
+    margin-top: 0px;
+    font-size: larger;
+    font-weight:500px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: norap;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-self:first baseline;
+    
+    
+}
+.btns{
+    width: 96%;
+    height: 80%;
+    margin-bottom: 2%;
+    display: grid;
+    justify-content: center;
+    grid-template-columns: repeat(4,50px);
+    gap: 1px;
+    border: 2px solid black;
+    background-color: #F5F5DC;
+    padding: 2px;
+    border-radius: 5px;
+}
+.nums{
+    width: 70%;
+    height: 50%;
+    border: 1px solid black;
+    background-color: red;
+    text-align: center;
+    color: white;
+    border-radius: 5px;
+    background-color: black;
+    margin: 5px;
+}
+.nums:hover{
+    background-color: #1e1e1e;
+    cursor: pointer;
+
+}
+.nums:active{
+    transform: translateY(4px);
+    box-shadow: 0 1px 0 #444;
+}
